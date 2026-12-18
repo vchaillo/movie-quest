@@ -1,0 +1,83 @@
+/* Native-style mobile presentation, shared by Safari and the installed PWA. */
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;background:#000;color:#f5f5f7}
+header{background:#000f!important;border-bottom:0;padding-inline:20px}
+header .logo-link{font-size:17px;letter-spacing:-.7px}
+header .account-trigger{min-width:44px;min-height:44px;padding:3px;border:0;background:transparent}
+main{padding:16px 20px 30px}
+/* Page titles sit directly on the canvas; detail metadata stays available. */
+#app>.hero:not(.person-profile-hero),.mq-library-heading{border:0;border-radius:0;background:none;box-shadow:none;padding:0;margin:6px 0 20px}
+#app>.hero:not(.person-profile-hero)>.eyebrow,#app>.hero:not(.person-profile-hero)>p,.mq-library-heading>p,.mq-library-section-heading>p{display:none}
+#app>.hero:not(.person-profile-hero)>h1,.mq-library-heading h1{font-size:34px;line-height:1.12;letter-spacing:-1.1px;font-weight:750;margin:0}
+.page-title-mobile{display:inline}.page-title-desktop{display:none}
+h2{font-size:21px;letter-spacing:-.5px;margin:24px 0 12px}
+.mq-library-section-heading{margin:18px 0 12px}
+.mq-library-section-heading h2{font-size:20px}
+/* A search row and a compact, horizontally scrollable scope selector. */
+#app .unified-filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px;align-items:center}
+#app .unified-filters>.search-field{order:0;flex:1 1 0;min-width:80px}
+#app .unified-filters>.suggestion-filter-trigger{order:1;flex:0 0 44px}
+#app .unified-filters>.mode-switch,#app .unified-filters>.explore-view-switch{order:2;flex:0 0 auto;margin:0}
+#app .unified-filters .mode-switch{gap:0;margin:0;background:none;border:0;padding:0}
+#app .unified-filters .mode-switch .icon-only{width:44px;min-width:44px;height:44px;border:0;border-radius:12px;background:#1c1c1e;color:#b9b9c1}
+/* The remaining button always describes the alternate layout. */
+#app .unified-filters .mode-switch .icon-only.active{display:none}
+#app .unified-filters>.filter-chips{order:4;flex:1 1 100%;min-width:0;display:flex;flex-wrap:nowrap;gap:2px;overflow-x:auto;background:#1c1c1e;padding:3px;border-radius:12px;scrollbar-width:none}
+#app .filter-chips::-webkit-scrollbar,.media-tabs::-webkit-scrollbar{display:none}
+#app .unified-filters .filter-chips button{flex:1 0 auto;min-height:38px;padding:6px 11px;border:0;border-radius:9px;color:#a6a6af;background:none;font-size:13px;font-weight:600;white-space:nowrap}
+#app .unified-filters .filter-chips button.active{background:#3a3a3c;color:#fff;box-shadow:0 1px 5px #0004}
+#app .search-field input,#app #watchedSearch{height:44px;min-height:44px;border:0;border-radius:12px;background:#1c1c1e;color:#f5f5f7;font-size:16px;padding:0 34px 0 34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e8e93' stroke-width='2'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m16 16 5 5'/%3E%3C/svg%3E");background-size:18px;background-repeat:no-repeat;background-position:11px center}
+#app .search-field input::placeholder{color:#8e8e93}
+#app .search-field .search-clear{right:3px;width:30px;height:36px;font-size:22px}
+#app .suggestion-filter-trigger{width:44px;height:44px;min-height:44px;border:0;border-radius:12px;background:#1c1c1e;color:var(--accent)}
+#app .unified-filters>select,#app .unified-filters>input:not([type=search]),#app #watchedSort{order:3;flex:1 1 100%;width:100%;min-width:0;max-width:none;height:44px;border:0;border-radius:12px;background-color:#1c1c1e;color:#b9b9c1;padding:0 12px;font-size:15px}
+#app .unified-filters>.random-film{order:5;min-height:44px;border:0;border-radius:12px;padding:10px 14px;background:#1c1c1e;font-size:13px}
+/* Navigation within a page uses grouped segmented controls. */
+#app .media-tabs{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;border:0;border-radius:12px;padding:3px;background:#1c1c1e;margin:12px 0}
+#app .media-tabs .media-tab{flex:1 0 auto;min-height:38px;padding:7px 10px;border:0;border-bottom:0!important;border-radius:9px;color:#a6a6af;background:none;font-size:12px;font-weight:600;white-space:nowrap}
+#app .media-tabs .media-tab.active{background:#3a3a3c;color:#fff;box-shadow:0 1px 5px #0004}
+#app .media-tabs .media-tab::after{display:none}
+#app .mq-library-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:0 0 20px;border:0;border-radius:12px;background:#1c1c1e;padding:3px;overflow:visible}
+#app .mq-library-nav button{min-width:0;min-height:44px;justify-content:center;gap:0;padding:6px 2px;border:0;border-radius:9px;background:none;color:#a6a6af;font-size:clamp(11px,3vw,13px);font-weight:600;white-space:nowrap;box-shadow:none}
+#app .mq-library-nav button svg{display:none}
+#app .mq-library-nav button[aria-current=page]{background:#3a3a3c;color:#fff;box-shadow:0 1px 5px #0004}
+#app .mq-following-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#1c1c1e;border-radius:16px;overflow:hidden;margin:0 0 18px}
+#app .mq-following-stats .stat-tile{padding:12px 8px;min-width:0;border:0;border-radius:0;background:none;text-align:center}
+#app .mq-following-stats .stat-tile+.stat-tile{border-left:1px solid #ffffff0b}
+#app .mq-following-stats strong{font-size:23px;line-height:1.2}
+#app .mq-following-stats span{font-size:11px;line-height:1.3}
+#app .profile-panel,#app .stat-tile,#app .mq-tile,#app .mq-row{border-color:transparent;border-radius:16px;background-color:#1c1c1e}
+#app .profile-panel{padding:18px;margin-block:14px}
+#app .profile-panel h2{margin-top:0}
+#app .profile-identity{margin-top:18px}
+#app .person-profile-hero{padding:16px;border:0;border-radius:20px;background:#1c1c1e}
+#app .detail{padding:16px;border:0;border-radius:20px;background:#1c1c1e}
+#app .suggestion-heading{gap:8px;margin-block:8px 14px}
+#app .random-film{border-radius:12px;min-height:44px;font-size:13px}
+#app .empty{border:0;border-radius:18px;background:#1c1c1e;padding:24px 18px;font-size:14px;line-height:1.5}
+#app .mq-calendar-toolbar{gap:12px}
+#app .mq-calendar-toolbar p{font-size:13px}
+/* Filter panels behave visually like iOS sheets and stay above the tab bar. */
+.mq-filter-overlay{z-index:200;align-items:flex-end;padding:0;background:#0008;backdrop-filter:blur(6px)}
+.mq-filter-dialog{width:100%;max-width:none;max-height:88dvh;overflow-y:auto;border:1px solid #ffffff12!important;border-bottom:0!important;border-radius:28px 28px 0 0!important;padding:22px 20px calc(18px + env(safe-area-inset-bottom));background:#1c1c1e}
+.mq-filter-dialog::before{content:"";display:block;width:36px;height:5px;border-radius:3px;background:#545458;margin:-10px auto 18px}
+.mq-filter-header h2{font-size:22px;letter-spacing:-.5px}
+.mq-filter-header button{min-width:44px;min-height:44px;border-radius:50%;background:#2c2c2e}
+.mq-filter-dialog h3{font-size:15px}
+.mq-filter-dialog .suggestion-chips button{min-height:40px;border:0;border-radius:11px;background:#2c2c2e;font-size:13px}
+.mq-filter-dialog .suggestion-chips button.active{background:var(--accent);color:#111}
+.mq-filter-footer{position:sticky;bottom:calc(-18px - env(safe-area-inset-bottom));background:#1c1c1e;padding:14px 0 calc(10px + env(safe-area-inset-bottom));margin-bottom:calc(-18px - env(safe-area-inset-bottom))}
+.mq-filter-footer button{min-height:44px;border-radius:14px!important;font-size:14px}
+header #mainNav:not([hidden]){background:#242426dc;border-color:#ffffff20;box-shadow:0 8px 24px #0005,inset 0 1px 0 #ffffff08}
+#mainNav .mobile-menu-links button[data-tab].active{background:#ffffff0b!important}
+@media(prefers-reduced-motion:no-preference){.mq-filter-dialog{animation:mq-sheet-enter .22s ease-out}@keyframes mq-sheet-enter{from{transform:translateY(25px);opacity:.5}to{transform:translateY(0);opacity:1}}}
+/* Override legacy button states that use !important in the shared stylesheet. */
+html{background:#000}
+body{min-height:100dvh}
+#app .unified-filters .mode-switch .icon-only.chosen{display:none!important}
+#app .suggestion-filter-trigger{width:44px!important;min-width:44px!important;height:44px!important;border:0!important;border-radius:12px!important;background:#1c1c1e!important;color:var(--accent)!important}
+#app .media-tabs .media-tab{border-radius:9px!important;border:0!important}
+#app .media-tabs .media-tab.active{background:#3a3a3c!important;color:#fff!important}
+#app .mq-suggestion-group .suggestion-heading .suggestion-filter-trigger{display:none!important}
+#app>h2+.media-tabs+p{display:none}
+#app .random-film{border:0!important;background:#1c1c1e!important;color:var(--accent);padding-inline:14px}
+#app button:focus-visible,#app input:focus-visible,#app select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
