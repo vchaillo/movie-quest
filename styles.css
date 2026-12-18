@@ -1064,3 +1064,5 @@ input[type="search"]::-webkit-search-cancel-button{appearance:none;-webkit-appea
  header{background:#101114fa;backdrop-filter:none;-webkit-backdrop-filter:none;flex-wrap:nowrap}
  .unified-filters .filter-chips{min-width:0;flex:0 1 auto}
 }
+
+.page-title-mobile{display:none}
