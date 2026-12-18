@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 const source = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
+const currentCache = source.match(/const CACHE = '([^']+)'/)[1];
 function worker(fetch = async () => { throw new Error('Offline'); }) {
   const listeners = {};
   const deleted = [];
@@ -19,7 +20,7 @@ function worker(fetch = async () => { throw new Error('Offline'); }) {
     },
     caches: {
       match: async () => new Response('Offline screen'),
-      keys: async () => ['other-app-cache', 'moviequest-shell-old', 'moviequest-shell-v1'],
+      keys: async () => ['other-app-cache', 'moviequest-shell-old', currentCache],
       delete: async key => { deleted.push(key); },
     },
   });
