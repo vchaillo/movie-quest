@@ -1025,3 +1025,42 @@ input[type="search"]::-webkit-search-cancel-button{appearance:none;-webkit-appea
  .mq-saga-movie-action{font-size:.75rem}
  #sagaMovieMatches button{gap:8px}
 }
+
+/* Installed app shell and touch navigation. */
+.tab-icon,.tab-mobile-label{display:none}
+.detail-back{display:none;border:1px solid #ffffff24;background:#ffffff0a;border-radius:14px;color:var(--accent);font-size:36px;line-height:1;width:44px;height:44px;flex-shrink:0}
+.pwa-status{position:fixed;z-index:220;top:calc(76px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:12px 16px;border:1px solid #ffffff24;border-radius:16px;background:#202229f5;box-shadow:0 10px 40px #0006;font-size:13px;text-align:center}
+.pwa-status button{color:var(--accent);border:0;background:transparent;font:inherit;font-weight:700;padding:8px}
+.pwa-install-dialog{width:min(390px,calc(100% - 40px));box-sizing:border-box;padding:28px;border:1px solid #ffffff26;border-radius:28px;background:#191b20;color:#f4f4f5;box-shadow:0 30px 100px #0009}
+.pwa-install-dialog::backdrop{background:#0009;backdrop-filter:blur(8px)}
+.pwa-install-dialog form{position:relative;text-align:center}.pwa-install-dialog img{border-radius:16px}.pwa-install-dialog h2{font-size:24px;letter-spacing:-.04em}.pwa-install-copy{color:#b4b6bd;line-height:1.65}.pwa-dialog-close{position:absolute;right:-12px;top:-16px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#aaa;font-size:28px}
+@media(max-width:850px){
+ body.mobile-menu-active{overflow:auto}
+ body{padding-bottom:calc(98px + env(safe-area-inset-bottom))}
+ body:not(.is-authenticated){padding-bottom:0}
+ header{position:sticky;top:0;z-index:80;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:#101114dc;border-bottom:1px solid #ffffff12;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+ header .logo-link{margin-right:auto;font-size:20px;white-space:nowrap;z-index:auto}
+ header #account{margin-left:auto;z-index:auto}
+ header .detail-back:not([hidden]){display:grid;place-items:center}
+ header .mobile-nav-toggle:not([hidden]){display:none!important}
+ header #mainNav:not([hidden]){position:fixed;inset:auto 10px max(10px,env(safe-area-inset-bottom));display:block!important;width:auto;height:auto;max-height:none;z-index:90;overflow:visible;padding:6px;border:1px solid #ffffff25;border-radius:27px;background:#24262be8;box-shadow:0 12px 36px #0007,inset 0 1px 0 #ffffff0a;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:none}
+ header #mainNav .mobile-menu-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;align-items:stretch;width:100%}
+ #mainNav .mobile-menu-links button[data-tab]{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:100%;min-width:0;min-height:57px;padding:7px 0!important;border:0;border-radius:20px;background:transparent!important;color:#aaaeb8;font-size:10px;line-height:1.2;font-weight:600;letter-spacing:0;text-align:center;transform:none!important;box-shadow:none!important}
+ #mainNav .mobile-menu-links button[data-tab]::before,#mainNav .mobile-menu-links button[data-tab]::after{display:none!important}
+ #mainNav .mobile-menu-links button[data-tab].active{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)!important}
+ #mainNav .tab-icon{display:block;width:23px;height:23px;flex-shrink:0}
+ #mainNav .tab-mobile-label{display:block}
+ #mainNav .tab-desktop-label{display:none}
+ main{padding:22px 16px 24px}
+ footer{display:none}
+ input,select,textarea{font-size:16px}
+ button,a,input,select{-webkit-tap-highlight-color:transparent}
+ .account-menu{max-width:calc(100vw - 32px)}
+ .is-standalone .install-panel{display:none}
+ .mq-list-modal-backdrop{padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(16px,env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:850px){
+ header{background:#101114fa;backdrop-filter:none;-webkit-backdrop-filter:none;flex-wrap:nowrap}
+ .unified-filters .filter-chips{min-width:0;flex:0 1 auto}
+}
