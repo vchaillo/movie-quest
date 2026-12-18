@@ -1,4 +1,4 @@
-const CACHE = 'moviequest-shell-v1';
+const CACHE = 'moviequest-shell-v2';
 const ASSETS = ['./offline.html', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png'];
 const assetUrls = new Set(ASSETS.map(path => new URL(path, self.registration.scope).href));
 self.addEventListener('install', event => {
